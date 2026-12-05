@@ -1,5 +1,5 @@
 # DSA_Practices
-# DSA-Journey
+# DSA :)
 
 Documenting my Data Structures and Algorithms practice.
 
